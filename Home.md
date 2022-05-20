@@ -1,11 +1,11 @@
 Welcome to the carportal-car-microservice wiki!
 
-Github Accounts
---------- | --------
-Dante Watson | [GitHub Page](https://github.com/)
-Drake Taylor | [GitHub Page](https://github.com/)
-Dustin L Jones | [GitHub Page](https://github.com/)
-Ethan Graham | [GitHub Page](https://github.com/Grahamet1999)
-Katie Fluck | [GitHub Page](https://github.com/)
-Leah Miller | [GitHub Page](https://github.com/)
-Tyler Robbins | [GitHub Page](https://github.com/)
+| Github Accounts |
+| --------- | -------- |
+| Dante Watson | [GitHub Page](https://github.com/) |
+| Drake Taylor | [GitHub Page](https://github.com/) |
+| Dustin L Jones | [GitHub Page](https://github.com/) |
+| Ethan Graham | [GitHub Page](https://github.com/Grahamet1999) |
+| Katie Fluck | [GitHub Page](https://github.com/) |
+| Leah Miller | [GitHub Page](https://github.com/) |
+| Tyler Robbins | [GitHub Page](https://github.com/) |
