@@ -8,4 +8,4 @@ Welcome to the carportal-car-microservice wiki!
 | Ethan Graham | [GitHub Page](https://github.com/Grahamet1999) |
 | Katie Fluck | [GitHub Page](https://github.com/KtFluck) |
 | Leah Miller | [GitHub Page](https://github.com/) |
-| Tyler Robbins | [GitHub Page](https://github.com/) |
+| Tyler Robbins | [GitHub Page](https://github.com/tylerrobbins5678) |
