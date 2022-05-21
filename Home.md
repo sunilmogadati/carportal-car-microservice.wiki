@@ -4,7 +4,7 @@ Welcome to the carportal-car-microservice wiki!
 | --------- | -------- |
 | Dante Watson | [GitHub Page](https://github.com/) |
 | Drake Taylor | [GitHub Page](https://github.com/Dracoagon) |
-| Dustin L Jones | [GitHub Page](https://github.com/) |
+| Dustin L Jones | [GitHub Page](https://github.com/DustinLJones) |
 | Ethan Graham | [GitHub Page](https://github.com/Grahamet1999) |
 | Katie Fluck | [GitHub Page](https://github.com/KtFluck) |
 | Leah Miller | [GitHub Page](https://github.com/) |
