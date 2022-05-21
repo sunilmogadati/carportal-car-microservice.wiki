@@ -2,7 +2,7 @@ Welcome to the carportal-car-microservice wiki!
 
 | Members | Github Accounts |
 | --------- | -------- |
-| Dante Watson | [GitHub Page](https://github.com/shaud93) |
+| Deante Watson | [GitHub Page](https://github.com/shaud93) |
 | Drake Taylor | [GitHub Page](https://github.com/Dracoagon) |
 | Dustin L Jones | [GitHub Page](https://github.com/DustinLJones) |
 | Ethan Graham | [GitHub Page](https://github.com/Grahamet1999) |
